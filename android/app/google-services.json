@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "739947297625",
+    "project_id": "applied-pager-460217-c4",
+    "storage_bucket": "applied-pager-460217-c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739947297625:android:7339cf6d93cb2099d32a48",
+        "android_client_info": {
+          "package_name": "com.example.dang_nhap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "739947297625-3drmh89ste8jv3j38cvquqdroe4q2tep.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXLDYmNIRBYAAqvI4-23WZJRSQfekA-PM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "739947297625-3drmh89ste8jv3j38cvquqdroe4q2tep.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
