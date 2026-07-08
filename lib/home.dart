@@ -1,4 +1,5 @@
 import 'package:dang_nhap/login.dart';
+import 'package:dang_nhap/screens/login_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:dang_nhap/home.dart';
 
@@ -69,7 +70,7 @@ class MyHome extends StatelessWidget {
             Navigator.push(
               context,
               MaterialPageRoute(
-                builder: (context) => MyLogin(),
+                builder: (context) => LoginScreen(),
               ),
             );
           }
